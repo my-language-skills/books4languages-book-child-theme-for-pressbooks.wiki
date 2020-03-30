@@ -12,6 +12,20 @@ Hide Summary secction
 </style>
 <?php endif; ?>
 
+
+Activate for a specifical page
+// wp-print integration hide exercises
+global $post;
+
+if( false !== strpos( $post->post_name, 'print' ) ) {
+    // Do Things
+?>
+<style>
+.textbox .textbox--exercise{ display: none; }
+</style>
+<?php
+}
+
 Mobile activation 
 
 <!-- @ADDED: Print pages is available jus in desktop -->

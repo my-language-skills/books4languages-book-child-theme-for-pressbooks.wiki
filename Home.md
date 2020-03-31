@@ -37,6 +37,17 @@ else :
 endif; ?>
 <!-- End of added code -->
 
+
+
+https://developer.wordpress.org/reference/functions/is_user_logged_in/
+<?php
+if ( is_user_logged_in() ) {
+    echo 'Welcome, registered user!';
+} else {
+    echo 'Welcome, visitor!';
+}
+?>
+
 * https://stackoverflow.com/questions/53422512/hide-element-with-specific-css-selector-in-wordpress/53422668
 * https://wordpress.stackexchange.com/questions/107532/hide-a-div-that-is-part-of-all-pages-on-one-specific-page
 

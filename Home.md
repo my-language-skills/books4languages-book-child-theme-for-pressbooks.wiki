@@ -64,3 +64,19 @@ YOUR JS CODE HERE
 </script>
 
 Insertar códigos CSS y JavaScript en <head> o antes de </body>.
+
+
+
+
+https://stackoverflow.com/questions/28656909/wordpress-multisite-add-function-to-functions-php-to-only-affect-1-site
+<?php
+function function_to_call(){
+
+    if( get_current_blog_id() === 1 ){
+        // Return something if the site ID matches the number one...
+    }
+
+    // Return something if the site ID does not match the number 1
+}
+add_filter( 'filter_name', 'function_to_call' );
+?>

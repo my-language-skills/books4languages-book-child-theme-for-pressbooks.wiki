@@ -80,3 +80,6 @@ function function_to_call(){
 }
 add_filter( 'filter_name', 'function_to_call' );
 ?>
+
+ContactForm 7
+https://code.tutsplus.com/articles/optimizing-contact-form-7-for-better-performance--wp-31255

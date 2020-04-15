@@ -83,3 +83,12 @@ add_filter( 'filter_name', 'function_to_call' );
 
 ContactForm 7
 https://code.tutsplus.com/articles/optimizing-contact-form-7-for-better-performance--wp-31255
+
+
+
+
+icon with text with url
+ <p> <a class="ebook" href="https://open.books4languages.com/register/student/" target="_blank" title="<?php _e( 'Download available for register students', 'pressbooks-book' ); ?>">
+	 <img id="ebook_icon" class="social_icon_class" src="https://i.imgur.com/vUxvbu5.png" alt="Download available for register students">
+ <span class="screen-reader-text"><?php _e( 'Download available for register students', 'pressbooks-book' ); ?></span>
+</a> Register for download.</p>

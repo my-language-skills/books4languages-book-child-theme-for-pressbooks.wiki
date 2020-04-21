@@ -1,6 +1,9 @@
 Welcome to the books4languages-book-child-theme-for-pressbooks wiki!
 
 Future code:
+	
+<a href="https://example.com" target="_blank" rel="noreferrer noopener" aria-label="This is an external link (opens in a new tab)">demo link</a>
+
 
 Hide Summary secction
 

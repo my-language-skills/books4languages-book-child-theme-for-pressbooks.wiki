@@ -99,3 +99,8 @@ icon with text with url
 	 <img id="ebook_icon" class="social_icon_class" src="https://i.imgur.com/vUxvbu5.png" alt="Download available for register students">
  <span class="screen-reader-text"><?php _e( 'Download available for register students', 'pressbooks-book' ); ?></span>
 </a> Register for download.</p>
+
+
+
+IMAGE INSTEAD OF DIV
+https://stackoverflow.com/questions/10829675/how-to-put-an-image-in-div-with-css

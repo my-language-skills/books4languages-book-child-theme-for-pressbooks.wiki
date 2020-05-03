@@ -1,5 +1,20 @@
 Welcome to the books4languages-book-child-theme-for-pressbooks wiki!
 
+// https://dashboard.popupsmart.com/dashboard
+		if(strpos($_SERVER['REQUEST_URI'], 'english') !== false && !is_user_logged_in() && is_single('chapter')) :
+
+			//
+		else:
+			     // either in about us, or contact, or management page is in view
+				?>	 <script type="text/javascript"  src="https://apiv2.popupsmart.com/api/Bundle/354620" async></script>
+
+			<?php endif; ?>
+
+
+
+
+
+
 <table>
 <table align="center"><caption>Table</caption>
 

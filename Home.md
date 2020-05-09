@@ -119,3 +119,15 @@ icon with text with url
 
 IMAGE INSTEAD OF DIV
 https://stackoverflow.com/questions/10829675/how-to-put-an-image-in-div-with-css
+
+
+https://developer.wordpress.org/reference/functions/get_post_meta/
+<?php if ( get_post_meta( get_the_ID(), 'thumb', true ) ) : ?>
+    <a href="<?php the_permalink() ?>" rel="bookmark">
+        <img class="thumb" src="<?php echo esc_url( get_post_meta( get_the_ID(), 'thumb', true ) ); ?>" alt="<?php the_title_attribute(); ?>" />
+    </a>
+<?php endif; ?>
+
+
+
+https://zeropointdevelopment.com/how-to-use-url-parameters-to-pass-data-to-wordpress/

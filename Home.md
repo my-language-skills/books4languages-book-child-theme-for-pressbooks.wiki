@@ -131,3 +131,22 @@ https://developer.wordpress.org/reference/functions/get_post_meta/
 
 
 https://zeropointdevelopment.com/how-to-use-url-parameters-to-pass-data-to-wordpress/
+
+
+
+
+
+
+
+function prefix_add_content ($content){
+  if(is_single('chapter') && is_main_query()){
+	$before = "This comes before the content.";
+$after1 = 	'<iframe src="https://worksheet.books4languages.com/english/wp-admin/admin-ajax.php?action=h5p_embed&id=12" frameborder="0" allowfullscreen="allowfullscreen"></iframe>';
+	$after = "This comes after the content (like my Podcast badge).";
+	$content = $before . $content . $after1 . $after;
+}
+	return $content;
+}
+add_filter ('the_content', 'prefix_add_content');
+
+?>

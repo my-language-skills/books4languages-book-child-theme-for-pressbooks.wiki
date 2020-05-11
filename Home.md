@@ -150,3 +150,8 @@ $after1 = 	'<iframe src="https://worksheet.books4languages.com/english/wp-admin/
 add_filter ('the_content', 'prefix_add_content');
 
 ?>
+
+
+
+// Setting default theme for new sites
+define( 'WP_DEFAULT_THEME', 'your-theme' );

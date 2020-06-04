@@ -1,5 +1,9 @@
 Welcome to the books4languages-book-child-theme-for-pressbooks wiki!
 
+https://developer.wordpress.org/reference/functions/set_transient/
+
+
+
 // https://dashboard.popupsmart.com/dashboard
 		if(strpos($_SERVER['REQUEST_URI'], 'english') !== false && !is_user_logged_in() && is_single('chapter')) :
 
